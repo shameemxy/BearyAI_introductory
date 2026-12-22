@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beary AI — Give the Beary Voice a Place in the Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Hero: full-bleed architectural canvas, navbar lives inside it (static, scrolls away) -->
+  <section class="hero grain" id="top">
+    <div class="hero-bg" data-speed="0.12"><img src="assets/mosque-courtyard.png" alt="" /></div>
+    <div class="hero-vignette" aria-hidden="true"></div>
+    <div class="hero-streaks" aria-hidden="true"></div>
+    <div class="hero-scrim" aria-hidden="true"></div>
+
+    <header class="masthead">
+      <a href="#top" class="wordmark">Beary AI</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#heritage">Heritage</a>
+        <a href="#lexicon">Lexicon</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#help">Join</a>
+      </nav>
+      <button class="btn btn-cream" data-open-modal data-role="Volunteer" data-title="Contribute to Beary AI" data-desc="Tell us how you would like to contribute — verifying words, recording elder audio, advising on script, or sponsoring compute.">Contribute</button>
+    </header>
+
+    <!-- Museum guide lines -->
+    <div class="guides" aria-hidden="true">
+      <svg viewBox="0 0 1000 1000" overflow="visible" preserveAspectRatio="xMidYMid meet">
+        <circle cx="500" cy="500" r="480" fill="none" stroke="rgba(250,246,238,.22)" stroke-width="1" vector-effect="non-scaling-stroke" />
+        <line x1="500" y1="-2000" x2="500" y2="3000" stroke="rgba(250,246,238,.22)" stroke-width="1" vector-effect="non-scaling-stroke" />
+        <line x1="-4000" y1="734" x2="5000" y2="734" stroke="rgba(250,246,238,.22)" stroke-width="1" vector-effect="non-scaling-stroke" />
+        <g fill="#FAF6EE">
+          <circle cx="500" cy="20" r="2" /><circle cx="500" cy="980" r="2" />
+          <circle cx="81" cy="734" r="2" /><circle cx="919" cy="734" r="2" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="hero-center">
+      <h1 class="hero-title">
+        <span class="ln"><span>Give the <em>Beary</em> voice</span></span>
+        <span class="ln"><span>a place in <em>history</em></span></span>
+      </h1>
+      <p class="hero-sub">An open, community-backed initiative turning 20,000 compiled Beary words into living language tools for Coastal Karnataka.</p>
+      <div class="hero-actions">
+        <a href="#lexicon" class="btn btn-cream">Explore 20k Lexicon</a>
+        <button class="hero-link" data-open-modal data-role="Volunteer" data-title="Contribute Your Voice" data-desc="Share a family proverb, verify words in your local dialect, or pledge a 15-second elder voice recording.">or contribute your voice <span aria-hidden="true">→</span></button>
+      </div>
+    </div>
+
+    <div class="hero-base">
+      <span class="hb-l">Mangaluru · Coastal Karnataka</span>
+      <a href="#heritage" class="hb-scroll">Scroll</a>
+      <span class="hb-r">20,000+ Words Compiled</span>
+    </div>
+  </section>
+
+  <!-- Heritage: torn-paper collage (ref-torn-collage) -->
+  <section class="heritage paper grain" id="heritage">
+    <div class="her-wrap">
+      <span class="weave" aria-hidden="true"></span>
+      <span class="ink-v" aria-hidden="true"></span>
+
+      <div class="her-title reveal">
+        <h2><span class="t1">beary base</span><em class="t2">born of trade, kept by memory.</em></h2>
+      </div>
+
+      <div class="news torn-a reveal">
+        <p>Beary takes its name from <em>Byara</em> — trade. Over centuries of commerce between Tulunadu and the Arabian Sea, it grew from Old Malayalam grammar, Tulu phonology, and Kannada and Perso-Arabic vocabulary into a mother tongue of its own.</p>
+        <p>Millions of messages move through phones every day in Romanized Beary, yet no model can read, translate or preserve it. We begin with 20,000 compiled words, so the language outlives the generation that speaks it best.</p>
+      </div>
+
+      <figure class="her-main reveal" data-img>
+        <div class="ph torn-b"><img src="assets/pathiri-elder.png" alt="An elder woman rolling pathiri flatbread on a woven mat in a courtyard verandah" loading="lazy" decoding="async" /></div>
+      </figure>
+
+      <figure class="her-inset reveal" data-img>
+        <div class="ph torn-c"><img src="assets/spice-trade-ledger.png" alt="Antique brass spice scale beside a merchant's ledger" loading="lazy" decoding="async" /></div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Voices & proverbs (ref-3) -->
+  <section class="quotes oxblood grain" id="voices" aria-label="Statements and proverbs">
+    <div class="orn" aria-hidden="true"><i class="s tl">✦</i><i class="s tr">✦</i><i class="s bl">✦</i><i class="s br">✦</i></div>
+    <div class="quotes-inner">
+      <div class="q-tabs" role="tablist" aria-label="Statements">
+        <button class="q-tab active" role="tab" aria-selected="true" data-idx="0">I</button>
+        <button class="q-tab" role="tab" aria-selected="false" data-idx="1">II</button>
+        <button class="q-tab" role="tab" aria-selected="false" data-idx="2">III</button>
+      </div>
+      <div class="q-stage">
+        <blockquote class="q-panel active" data-idx="0"><p>“Trade built the coast; our mother tongue carries its memory.”</p></blockquote>
+        <blockquote class="q-panel" data-idx="1"><p>“Every proverb spoken by an elder is a library no machine has read yet.”</p></blockquote>
+        <div class="q-panel q-open" data-idx="2">
+          <h3>Community Proverb Archive</h3>
+          <ol class="slots">
+            <li><span class="slot-name">Beary</span><span class="slot-blank">The saying, as it is spoken</span></li>
+            <li><span class="slot-name">ಕನ್ನಡ</span><span class="slot-blank">In Kannada script</span></li>
+            <li><span class="slot-name">English</span><span class="slot-blank">Its meaning, in your words</span></li>
+          </ol>
+          <p class="slot-note">Native speakers: add a verified Beary proverb so nothing is falsely attributed.</p>
+        </div>
+      </div>
+      <button class="btn btn-cream" data-open-modal data-role="Volunteer" data-title="Submit a Verified Proverb" data-desc="Share a proverb from your family elders — in Beary, in Kannada script, and in English — with your hometown dialect.">Submit a Verified Proverb</button>
+    </div>
+  </section>
+
+  <!-- Who we are: layered composition (ref-emerald-card) -->
+  <section class="founder charcoal grain" id="about">
+    <div class="founder-inner">
+      <h2 class="founder-title reveal">The coast is the same,<br /><em>but the century has changed.</em></h2>
+
+      <div class="stage reveal">
+        <div class="board">
+          <figure class="board-photo" data-img><img src="assets/bunder-mariners.png" alt="Two mariners loading jute sacks onto a wooden sailboat at the Bunder quayside" loading="lazy" decoding="async" /></figure>
+          <p class="board-line">Mangaluru, then and now.</p>
+        </div>
+
+        <div class="sand">
+          <span class="tape t1" aria-hidden="true"></span><span class="tape t2" aria-hidden="true"></span>
+          <figure class="sand-photo" data-img><img src="assets/researcher-manuscript.png" alt="A researcher writing beside a laptop and old manuscripts" loading="lazy" decoding="async" /></figure>
+        </div>
+
+        <article class="note">
+          <h3>Two builders, one first milestone.</h3>
+          <p>We are two student developers from coastal Karnataka, starting this in December alongside our coursework. We have not built a finished AI. We have a first milestone: <strong>20,000 Beary words, compiled in JSON</strong>.</p>
+          <p>Regional language projects tend to stall when one person owns them. So we are opening the door early, and inviting native speakers, linguists and institutions to shape this in the open.</p>
+          <div class="note-foot"><span>Dec 2026</span><span>Mangaluru</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lexicon -->
+  <section class="lexicon paper grain" id="lexicon">
+    <div class="lex-wrap">
+      <div class="lex-head reveal">
+        <h2 class="display">The Open <em>Lexicon</em></h2>
+        <p class="lex-lede">A curated preview from our 20,000-word Beary compilation. Select any entry to inspect dialect usage, suggest a correction, or pledge a voice recording.</p>
+      </div>
+
+      <div class="lex-bar">
+        <div class="lex-bar-top">
+          <input type="search" id="lexiconSearch" aria-label="Search the lexicon" placeholder="Search Beary word, ಕನ್ನಡ, meaning, or dialect..." autocomplete="off" />
+          <button class="lex-random" id="lexRandom" type="button"><span aria-hidden="true">↻</span> Random Word</button>
+          <span class="count" id="lexCount" aria-live="polite"></span>
+        </div>
+        <div class="filters" id="dividers" role="tablist" aria-label="Categories"><button class="filter active" role="tab" data-category="All">All</button></div>
+      </div>
+
+      <div class="lex-split">
+        <aside class="specimen" id="specimen" aria-live="polite" aria-label="Selected entry">
+          <div class="spec-inner" id="specInner"></div>
+        </aside>
+
+        <div class="ledger">
+          <ol class="ledger-list" id="ledgerList"></ol>
+          <div class="ledger-more">
+            <p><span id="moreCount">+ 19,990</span> more compiled words awaiting community verification</p>
+            <button class="btn btn-ink" data-open-modal data-role="Volunteer" data-title="Help Verify the Lexicon" data-desc="Join as a dialect reviewer: check spellings, meanings and example sentences from the 20,000-word compilation against how your family speaks.">Help Verify →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roadmap -->
+  <section class="roadmap charcoal grain" id="roadmap">
+    <div class="wrap">
+      <h2 class="display reveal">Three stations, <em>built in the open.</em></h2>
+      <ol class="timeline" id="timeline">
+        <span class="rail" aria-hidden="true"><span class="rail-fill" id="railFill"></span></span>
+
+        <li class="node left reveal" data-n="01">
+          <span class="dot"></span>
+          <figure class="fig" data-img><div class="ph"><img src="assets/carved-teak-doorway.png" alt="Carved teak doorway of a coastal house" loading="lazy" decoding="async" /></div></figure>
+          <div class="node-copy">
+            <h3><span class="n">01 ·</span> Open 20k Lexicon</h3>
+            <p>Clean the data, standardize spelling aliases, and publish a searchable dialect dictionary.</p>
+          </div>
+        </li>
+        <li class="node right reveal">
+          <span class="dot"></span>
+          <figure class="fig" data-img><div class="ph"><img src="assets/daff-circle.png" alt="Men in white playing daff frame drums in a courtyard while elders look on" loading="lazy" decoding="async" /></div></figure>
+          <div class="node-copy">
+            <h3><span class="n">02 ·</span> Living Voice &amp; Elder Corpus</h3>
+            <p>Collect parallel sentences and 15-second elder voice notes, preserving the rhythm and idiom of coastal speech.</p>
+          </div>
+        </li>
+        <li class="node left reveal">
+          <span class="dot"></span>
+          <figure class="fig" data-img><div class="ph"><img src="assets/researcher-manuscript.png" alt="A researcher writing in a notebook beside a laptop and old manuscripts" loading="lazy" decoding="async" /></div></figure>
+          <div class="node-copy">
+            <h3><span class="n">03 ·</span> Beary AI &amp; Open Public API</h3>
+            <p>LoRA + RAG Indic models for translation, speech and mobile keyboards, released openly.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- What we need -->
+  <section class="needs paper grain" id="help">
+    <div class="wrap">
+      <h2 class="display reveal">What we need <em>to grow.</em></h2>
+      <div class="needs-cols">
+        <article class="need reveal">
+          <h3>Volunteers &amp; Speakers</h3>
+          <p>Native speakers across coastal Karnataka and the Gulf diaspora, to verify meanings, share idioms and record short elder voice notes.</p>
+          <button class="btn btn-ink" data-open-modal data-role="Volunteer" data-title="Volunteer Signup" data-desc="Join as a dialect reviewer, sentence contributor, or voice-note collector.">Apply as Volunteer</button>
+        </article>
+        <article class="need reveal">
+          <h3>Linguists &amp; Institutions</h3>
+          <p>Scholars, writers and cultural bodies such as the Beary Sahitya Academy, to advise on spelling, script standards and open ethics.</p>
+          <button class="btn btn-ink" data-open-modal data-role="Institution" data-title="Institutional Partner" data-desc="Connect with us regarding academic collaboration, dictionary reviews, or cultural stewardship.">Partner With Us</button>
+        </article>
+        <article class="need reveal">
+          <h3>Sponsors &amp; Partners</h3>
+          <p>Compute credits, hosting, small grants, or community organizations willing to sustain open-source preservation.</p>
+          <button class="btn btn-ink" data-open-modal data-role="Sponsor" data-title="Sponsor / Support Beary AI" data-desc="Let us know how your organization can help sponsor compute, hosting, or outreach.">Support the Project</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer charcoal grain">
+    <div class="footer-bg"><img src="assets/mangaluru-coast-boat.png" alt="" loading="lazy" decoding="async" /></div>
+    <div class="footer-inner">
+      <div>
+        <div class="wordmark">Beary AI</div>
+        <p class="pledge">Open-source cultural pledge: community-contributed language data will remain openly stewarded for Beary preservation and education, and never locked behind exploitative paywalls.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#heritage">Heritage</a>
+        <a href="#lexicon">Lexicon</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#help">Join</a>
+      </nav>
+    </div>
+    <div class="footer-base">
+      <span>© 2026 Beary AI Initiative · Mangaluru, coastal Karnataka</span>
+      <span>Frontend prototype · ready for JSON &amp; Supabase integration</span>
+    </div>
+  </footer>
+
+  <!-- Intake Modal -->
+  <div class="modal-backdrop" id="intakeModal">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <h3 id="modalTitle">Contribute</h3>
+      <p id="modalDesc" class="modal-desc"></p>
+      <form id="intakeForm">
+        <div class="form-group"><label for="fullName">Your name</label><input type="text" id="fullName" required placeholder="e.g., Rashid Ahmed" /></div>
+        <div class="form-group"><label for="contact">Email or WhatsApp</label><input type="text" id="contact" required placeholder="name@example.com or +91…" /></div>
+        <div class="form-group">
+          <label for="modalRole">Role</label>
+          <select id="modalRole">
+            <option value="Volunteer">Community Volunteer</option>
+            <option value="Institution">Linguist / Institution</option>
+            <option value="Sponsor">Sponsor / Tech Partner</option>
+          </select>
+        </div>
+        <div class="form-group"><label for="notes">Message, dialect or suggestion</label><textarea id="notes" rows="3" placeholder="Share your hometown dialect, idea, or how you'd like to help…"></textarea></div>
+        <button type="submit" class="btn btn-ink" style="width:100%">Submit Interest</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
