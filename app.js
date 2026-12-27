@@ -1,25 +1,13 @@
 // BEARY AI — Interactive Frontend Controller
-// Zero build steps. Reads data/sample-lexicon.json when served over HTTP, otherwise uses the fallback slice.
-
-const FALLBACK_LEXICON = [
-  { word: "Byara", kannada: "ಬ್ಯಾರ", meaning: "Trade, commerce, mercantile exchange — the root of the name Beary.", dialect: "Mangaluru", category: "Heritage", example: "Ida byarada naadu." },
-  { word: "Bavva / Baava", kannada: "ಬಾವ", meaning: "Father or respected elder gentleman; used warmly across coastal households.", dialect: "Mangaluru / Puttur", category: "Kinship", example: "Bavva bandaro?" },
-  { word: "Umma", kannada: "ಉಮ್ಮ", meaning: "Mother; central voice of oral storytelling and home proverbs.", dialect: "All Dialects", category: "Kinship", example: "Umma chaya undakki." },
-  { word: "Chaya", kannada: "ಚಾಯ", meaning: "Tea — often spiced black tea served to guests along with coastal snacks.", dialect: "All Dialects", category: "Hospitality", example: "Oru glass chaya kodi." },
-  { word: "Kadal", kannada: "ಕಡಲ್", meaning: "The sea or ocean — referring to the Arabian Sea bordering Tulunadu.", dialect: "Mangaluru / Kasaragod", category: "Geography", example: "Kadaltheerath sandhe." },
-  { word: "Pathiri", kannada: "ಪತ್ತಿರಿ", meaning: "Traditional coastal rice flatbread, often served at gatherings and festivals.", dialect: "All Dialects", category: "Culinary", example: "Pathiriyum meen saarum." },
-  { word: "Palli", kannada: "ಪಳ್ಳಿ", meaning: "Mosque — historic wooden timber mosques are hallmarks of Bunder and coastal towns.", dialect: "All Dialects", category: "Architecture", example: "Palliye poovand." },
-  { word: "Bunder", kannada: "ಬಂದರ್", meaning: "Old port or harbour — the historic trading quarter of Mangaluru.", dialect: "Mangaluru", category: "Geography", example: "Bunderil kappal nikkund." },
-  { word: "Samaadhana", kannada: "ಸಮಾಧಾನ", meaning: "Peace, patience, or quiet composure.", dialect: "Bantwal / Puttur", category: "Expression", example: "Samaadhanathil irikk." },
-  { word: "Base", kannada: "ಬಾಸೆ", meaning: "Language, speech, or mother tongue (as in Beary Base).", dialect: "All Dialects", category: "Heritage", example: "Beary base nammada abhimaana." }
-];
+// Zero build steps. Reads data/sample-lexicon.json, so the site must be served over HTTP.
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-let lexiconData = [...FALLBACK_LEXICON];
+let lexiconData = [];
+let loadState = 'loading';  // 'loading' | 'ready' | 'failed'
 let activeCategory = 'All';
 
 /* ---------- Photographs not yet on disk: collapse the slot, no placeholder boxes ---------- */
@@ -88,6 +76,9 @@ let visible = [];         // indices currently listed
 let fadeTimer = null;
 
 const catNo = (i) => `№ ${String(i + 1).padStart(4, '0')}`;
+const dialectOf = (item) => item.dialect && item.dialect !== 'Not recorded' ? item.dialect : '';
+// Lets plain typing match the romanisation: "e" finds ē and ϵ, "t" finds ṭ. Kannada is unaffected.
+const fold = (v) => String(v || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ϵ/g, 'e').toLowerCase();
 
 function buildFilters() {
   if (!filtersEl) return;
@@ -104,7 +95,7 @@ filtersEl?.addEventListener('click', e => {
 
 function specimenHTML(item, i) {
   return `
-    <div class="spec-top"><span><b>${catNo(i)}</b></span><span>${esc(item.dialect)}</span></div>
+    <div class="spec-top"><span><b>${catNo(i)}</b></span><span>${esc(dialectOf(item))}</span></div>
     <h3 class="spec-word">${esc(item.word)}</h3>
     <p class="spec-kn" lang="kn">${esc(item.kannada)}</p>
     ${item.phonetic ? `<p class="spec-phon">/${esc(item.phonetic)}/</p>` : ''}
@@ -133,11 +124,16 @@ function showSpecimen(i, { animate = true, flash = false } = {}) {
 
 function renderLedger() {
   if (!ledgerList) return;
+  if (loadState !== 'ready') {
+    const text = loadState === 'loading' ? 'Loading the preview…' : 'The preview could not be loaded. Please refresh the page.';
+    ledgerList.innerHTML = `<li class="ledger-empty">${text}</li>`;
+    return;
+  }
   const q = (searchInput?.value || '').trim().toLowerCase();
   visible = lexiconData.map((_, i) => i).filter(i => {
     const item = lexiconData[i];
     const okCat = activeCategory === 'All' || item.category === activeCategory;
-    const okQ = !q || [item.word, item.meaning, item.kannada, item.dialect, item.example].some(v => String(v || '').toLowerCase().includes(q));
+    const okQ = !q || [item.word, item.meaning, item.kannada, dialectOf(item), item.example].some(v => fold(v).includes(fold(q)));
     return okCat && okQ;
   });
   const filtered = q || activeCategory !== 'All';
@@ -156,7 +152,7 @@ function renderLedger() {
       <span class="r-no">${catNo(i)}</span>
       <span class="r-word"><b>${esc(item.word)}</b><span lang="kn">${esc(item.kannada)}</span></span>
       <span class="r-mean">${esc(item.meaning)}</span>
-      <span class="r-dia">${esc(item.dialect)}</span>
+      <span class="r-dia">${esc(dialectOf(item))}</span>
     </button></li>`;
   }).join('');
   if (!visible.includes(activeIndex)) showSpecimen(visible[0]);
@@ -176,6 +172,7 @@ ledgerList?.addEventListener('click', e => {
 });
 
 $('#lexRandom')?.addEventListener('click', () => {
+  if (!lexiconData.length) return;
   let pool = visible.length ? visible : lexiconData.map((_, i) => i);
   if (pool.length > 1) pool = pool.filter(i => i !== activeIndex);
   const i = pool[Math.floor(Math.random() * pool.length)];
@@ -189,6 +186,7 @@ specimen?.addEventListener('click', e => {
   const btn = e.target.closest('[data-act]');
   if (!btn) return;
   const item = lexiconData[activeIndex];
+  if (!item) return;
   const label = `${catNo(activeIndex)} · ${item.word} (${item.kannada})`;
   if (btn.dataset.act === 'edit') {
     openModal('Suggest an Edit', `Help refine “${item.word}”: spelling variants, dialect notes, meaning or example sentences.`, 'Volunteer',
@@ -200,21 +198,27 @@ specimen?.addEventListener('click', e => {
 });
 
 searchInput?.addEventListener('input', renderLedger);
-buildFilters();
 renderLedger();
-showSpecimen(0, { animate: false });
 
 fetch('data/sample-lexicon.json')
-  .then(res => res.ok ? res.json() : null)
+  .then(res => {
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+  })
   .then(data => {
-    if (!Array.isArray(data) || !data.length) return;
+    if (!Array.isArray(data) || !data.length) throw new Error('empty preview');
     lexiconData = data;
+    loadState = 'ready';
     activeIndex = 0;
     buildFilters();
     renderLedger();
     showSpecimen(visible.length ? visible[0] : 0, { animate: false });
   })
-  .catch(() => {});
+  .catch(err => {
+    loadState = 'failed';
+    renderLedger();
+    console.error('Lexicon preview failed to load:', err.message);
+  });
 
 /* ---------- Intake modal ---------- */
 const modalBackdrop = $('#intakeModal');

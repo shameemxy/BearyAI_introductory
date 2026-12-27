@@ -1,82 +1,402 @@
 [
   {
-    "word": "Byara",
-    "kannada": "ಬ್ಯಾರ",
-    "meaning": "Trade, commerce, mercantile exchange — the root of the name Beary.",
-    "dialect": "Mangaluru",
-    "category": "Heritage",
-    "example": "Ida byarada naadu."
-  },
-  {
-    "word": "Bavva / Baava",
-    "kannada": "ಬಾವ",
-    "meaning": "Father or respected elder gentleman; used warmly across coastal households.",
-    "dialect": "Mangaluru / Puttur",
-    "category": "Kinship",
-    "example": "Bavva bandaro?"
-  },
-  {
-    "word": "Umma",
+    "word": "umma",
     "kannada": "ಉಮ್ಮ",
-    "meaning": "Mother; central voice of oral storytelling and home proverbs.",
-    "dialect": "All Dialects",
-    "category": "Kinship",
-    "example": "Umma chaya undakki."
+    "meaning": "Mother",
+    "kannada_meaning": "ಅಮ್ಮ, ತಾಯಿ",
+    "dialect": "Not recorded",
+    "category": "Relation"
   },
   {
-    "word": "Chaya",
-    "kannada": "ಚಾಯ",
-    "meaning": "Tea — often spiced black tea served to guests along with coastal snacks.",
-    "dialect": "All Dialects",
-    "category": "Hospitality",
-    "example": "Oru glass chaya kodi."
+    "word": "abba",
+    "kannada": "ಅಬ್ಬ",
+    "meaning": "Father",
+    "kannada_meaning": "ಅಪ್ಪ, ತಂದೆ",
+    "dialect": "Not recorded",
+    "category": "Relation"
   },
   {
-    "word": "Kadal",
-    "kannada": "ಕಡಲ್",
-    "meaning": "The sea or ocean — referring to the Arabian Sea bordering Tulunadu.",
-    "dialect": "Mangaluru / Kasaragod",
-    "category": "Geography",
-    "example": "Kadaltheerath sandhe."
+    "word": "abbumma",
+    "kannada": "ಅಬ್ಬುಮ್ಮ",
+    "meaning": "Parents",
+    "kannada_meaning": "ತಂದೆ ತಾಯಿ",
+    "dialect": "Not recorded",
+    "category": "Relation"
   },
   {
-    "word": "Pathiri",
-    "kannada": "ಪತ್ತಿರಿ",
-    "meaning": "Traditional coastal rice flatbread, often served at gatherings and festivals.",
-    "dialect": "All Dialects",
-    "category": "Culinary",
-    "example": "Pathiriyum meen saarum."
+    "word": "mūtōnu",
+    "kannada": "ಮೂತೋನು",
+    "meaning": "Elder brother",
+    "kannada_meaning": "ಹಿರಿಯ ಸಹೋದರ, ಅಣ್ಣ",
+    "dialect": "Not recorded",
+    "category": "Relation"
   },
   {
-    "word": "Palli",
-    "kannada": "ಪಳ್ಳಿ",
-    "meaning": "Mosque — historic wooden timber mosques are hallmarks of Bunder and coastal towns.",
-    "dialect": "All Dialects",
-    "category": "Architecture",
-    "example": "Palliye poovand."
+    "word": "kiḍāvu",
+    "kannada": "ಕಿಡಾವು",
+    "meaning": "Child; infant",
+    "kannada_meaning": "ಮಗು",
+    "dialect": "Not recorded",
+    "category": "Ages and Stages of Life"
   },
   {
-    "word": "Bunder",
-    "kannada": "ಬಂದರ್",
-    "meaning": "Old port or harbour — the historic trading quarter of Mangaluru.",
-    "dialect": "Mangaluru",
-    "category": "Geography",
-    "example": "Bunderil kappal nikkund."
+    "word": "kelava",
+    "kannada": "ಕೆಲವ",
+    "meaning": "Old man",
+    "kannada_meaning": "ಮುದುಕ, ವೃದ್ಧ",
+    "dialect": "Not recorded",
+    "category": "Ages and Stages of Life"
   },
   {
-    "word": "Samaadhana",
-    "kannada": "ಸಮಾಧಾನ",
-    "meaning": "Peace, patience, or quiet composure.",
-    "dialect": "Bantwal / Puttur",
-    "category": "Expression",
-    "example": "Samaadhanathil irikk."
+    "word": "moga",
+    "kannada": "ಮೊಗ",
+    "meaning": "Face",
+    "kannada_meaning": "ಮುಖ",
+    "dialect": "Not recorded",
+    "category": "Parts of Body"
   },
   {
-    "word": "Base",
+    "word": "mīsϵ",
+    "kannada": "ಮೀಸೆ",
+    "meaning": "Moustache",
+    "kannada_meaning": "ಮೀಸೆ",
+    "dialect": "Not recorded",
+    "category": "Parts of Body"
+  },
+  {
+    "word": "uddatto",
+    "kannada": "ಉದ್ದತ್ತೊ",
+    "meaning": "Long",
+    "kannada_meaning": "ಉದ್ದವಾದ",
+    "dialect": "Not recorded",
+    "category": "Weights and Measures"
+  },
+  {
+    "word": "beralụ",
+    "kannada": "ಬೆರಲ್",
+    "meaning": "Finger",
+    "kannada_meaning": "ಬೆರಳು",
+    "dialect": "Not recorded",
+    "category": "Parts of Body"
+  },
+  {
+    "word": "māligϵ",
+    "kannada": "ಮಾಲಿಗೆ",
+    "meaning": "Upstairs",
+    "kannada_meaning": "ಮಾಳಿಗೆ",
+    "dialect": "Not recorded",
+    "category": "House and Its Parts"
+  },
+  {
+    "word": "kaṭṭōna",
+    "kannada": "ಕಟ್ಟೋನ",
+    "meaning": "Building",
+    "kannada_meaning": "ಕಟ್ಟಡ",
+    "dialect": "Not recorded",
+    "category": "House and Its Parts"
+  },
+  {
+    "word": "cīlϵ",
+    "kannada": "ಚೀಲೆ",
+    "meaning": "Bag",
+    "kannada_meaning": "ಚೀಲ",
+    "dialect": "Not recorded",
+    "category": "Household Articles and Tools"
+  },
+  {
+    "word": "evuḍϵ",
+    "kannada": "ಎವುಡೆ",
+    "meaning": "Where?",
+    "kannada_meaning": "ಎಲ್ಲಿ ?",
+    "dialect": "Not recorded",
+    "category": "Interrogative Words"
+  },
+  {
+    "word": "paccϵ",
+    "kannada": "ಪಚ್ಚೆ",
+    "meaning": "Green",
+    "kannada_meaning": "ಹಸಿರು, ಹಸಿ, ಮರಕತ",
+    "dialect": "Not recorded",
+    "category": "Fruits"
+  },
+  {
+    "word": "gōdi",
+    "kannada": "ಗೋದಿ",
+    "meaning": "Wheat",
+    "kannada_meaning": "ಗೋದಿ",
+    "dialect": "Not recorded",
+    "category": "Cereals and Pulses"
+  },
+  {
+    "word": "tuyi",
+    "kannada": "ತುಯಿ",
+    "meaning": "Feather",
+    "kannada_meaning": "ಗರಿ",
+    "dialect": "Not recorded",
+    "category": "Birds"
+  },
+  {
+    "word": "jāvu",
+    "kannada": "ಜಾವು",
+    "meaning": "Night",
+    "kannada_meaning": "ರಾತ್ರಿ",
+    "dialect": "Not recorded",
+    "category": "Week Days, Months, Seasons, Time and Calendar"
+  },
+  {
+    "word": "ippa",
+    "kannada": "ಇಪ್ಪ",
+    "meaning": "Now",
+    "kannada_meaning": "ಈಗ",
+    "dialect": "Not recorded",
+    "category": "Week Days, Months, Seasons, Time and Calendar"
+  },
+  {
+    "word": "pani",
+    "kannada": "ಪನಿ",
+    "meaning": "Fever",
+    "kannada_meaning": "ಜ್ವರ",
+    "dialect": "Not recorded",
+    "category": "Diseases"
+  },
+  {
+    "word": "bēṇṭϵgāra",
+    "kannada": "ಬೇಂಟೆಗಾರ",
+    "meaning": "Hunter",
+    "kannada_meaning": "ಬೇಟೆಗಾರ",
+    "dialect": "Not recorded",
+    "category": "Professions and Occupations"
+  },
+  {
+    "word": "ūḍϵ",
+    "kannada": "ಊಡೆ",
+    "meaning": "Here",
+    "kannada_meaning": "ಇಲ್ಲಿ",
+    "dialect": "Not recorded",
+    "category": "Directions"
+  },
+  {
+    "word": "avuḍϵ",
+    "kannada": "ಅವುಡೆ",
+    "meaning": "There",
+    "kannada_meaning": "ಅಲ್ಲಿ",
+    "dialect": "Not recorded",
+    "category": "Directions"
+  },
+  {
+    "word": "agatayụa",
+    "kannada": "ಅಗತ್ಯ",
+    "meaning": "Necessity",
+    "kannada_meaning": "ಅಗತ್ಯ, ಅವಶ್ಯ, ಅವಶ್ಯಕತೆ",
+    "dialect": "Not recorded",
+    "category": "Corporate World"
+  },
+  {
+    "word": "būku",
+    "kannada": "ಬೂಕು",
+    "meaning": "Book",
+    "kannada_meaning": "ಪುಸ್ತಕ",
+    "dialect": "Not recorded",
+    "category": "Stationery"
+  },
+  {
+    "word": "bāsϵ",
     "kannada": "ಬಾಸೆ",
-    "meaning": "Language, speech, or mother tongue (as in Beary Base).",
-    "dialect": "All Dialects",
-    "category": "Heritage",
-    "example": "Beary base nammada abhimaana."
+    "meaning": "Language",
+    "kannada_meaning": "ಭಾಷೆ, ವಾಗ್ದಾನ",
+    "dialect": "Not recorded",
+    "category": "Language, Literature and Grammar"
+  },
+  {
+    "word": "kānūnu",
+    "kannada": "ಕಾನೂನು",
+    "meaning": "Law",
+    "kannada_meaning": "ಕಾನೂನು",
+    "dialect": "Not recorded",
+    "category": "Law and Courts"
+  },
+  {
+    "word": "eppa",
+    "kannada": "ಎಪ್ಪ",
+    "meaning": "When?",
+    "kannada_meaning": "ಯಾವಾಗ ? ಎಂದು ?",
+    "dialect": "Not recorded",
+    "category": "Interrogative Words"
+  },
+  {
+    "word": "idụ",
+    "kannada": "ಇದ್",
+    "meaning": "This",
+    "kannada_meaning": "ಇದು",
+    "dialect": "Not recorded",
+    "category": "Pronouns"
+  },
+  {
+    "word": "mūku",
+    "kannada": "ಮೂಕು",
+    "meaning": "Nose",
+    "kannada_meaning": "ಮೂಗು",
+    "dialect": "Not recorded",
+    "category": "Parts of Body"
+  },
+  {
+    "word": "bālϵ",
+    "kannada": "ಬಾಲೆ",
+    "meaning": "Banana",
+    "kannada_meaning": "ಬಾಳೆಹಣ್ಣು",
+    "dialect": "Not recorded",
+    "category": "Fruits"
+  },
+  {
+    "word": "basalϵ",
+    "kannada": "ಬಸಲೆ",
+    "meaning": "Spinach",
+    "kannada_meaning": "ಬಸಳೆ",
+    "dialect": "Not recorded",
+    "category": "Vegetable"
+  },
+  {
+    "word": "kottambari",
+    "kannada": "ಕೊತ್ತಂಬರಿ",
+    "meaning": "Coriander",
+    "kannada_meaning": "ಕೊತ್ತಂಬರಿ",
+    "dialect": "Not recorded",
+    "category": "Spices"
+  },
+  {
+    "word": "pakki",
+    "kannada": "ಪಕ್ಕಿ",
+    "meaning": "Bird",
+    "kannada_meaning": "ಪಕ್ಷಿ, ಹಕ್ಕಿ",
+    "dialect": "Not recorded",
+    "category": "Birds"
+  },
+  {
+    "word": "kudurϵ",
+    "kannada": "ಕುದುರೆ",
+    "meaning": "Horse",
+    "kannada_meaning": "ಕುದುರೆ",
+    "dialect": "Not recorded",
+    "category": "Animals"
+  },
+  {
+    "word": "elϵ",
+    "kannada": "ಎಲೆ",
+    "meaning": "Leaf",
+    "kannada_meaning": "ಎಲೆ",
+    "dialect": "Not recorded",
+    "category": "Plants, Herbs, Parts of Trees"
+  },
+  {
+    "word": "palabastụ",
+    "kannada": "ಪಲಬಸ್ತ್",
+    "meaning": "Fruits",
+    "kannada_meaning": "ಹಣ್ಣು ಹಂಪಲು",
+    "dialect": "Not recorded",
+    "category": "Plants, Herbs, Parts of Trees"
+  },
+  {
+    "word": "pullu",
+    "kannada": "ಪುಲ್ಲು",
+    "meaning": "Grass",
+    "kannada_meaning": "ಹುಲ್ಲು",
+    "dialect": "Not recorded",
+    "category": "Plants, Herbs, Parts of Trees"
+  },
+  {
+    "word": "iṭṭigϵ",
+    "kannada": "ಇಟ್ಟಿಗೆ",
+    "meaning": "Brick",
+    "kannada_meaning": "ಇಟ್ಟಿಗೆ",
+    "dialect": "Not recorded",
+    "category": "House and Its Parts"
+  },
+  {
+    "word": "kulumϵ",
+    "kannada": "ಕುಲುಮೆ",
+    "meaning": "Furnace",
+    "kannada_meaning": "ಕುಲುಮೆ",
+    "dialect": "Not recorded",
+    "category": "Buildings and Places"
+  },
+  {
+    "word": "mukyamantri",
+    "kannada": "ಮುಕ್ಯಮಂತ್ರಿ",
+    "meaning": "Chief Minister",
+    "kannada_meaning": "ಮುಖ್ಯಮಂತ್ರಿ",
+    "dialect": "Not recorded",
+    "category": "Political Life and Administration"
+  },
+  {
+    "word": "kuri",
+    "kannada": "ಕುರಿ",
+    "meaning": "Sheep; goat",
+    "kannada_meaning": "ಕುರಿ",
+    "dialect": "Not recorded",
+    "category": "Animals"
+  },
+  {
+    "word": "krānti",
+    "kannada": "ಕ್ರಾಂತಿ",
+    "meaning": "Revolution",
+    "kannada_meaning": "ಕ್ರಾಂತಿ",
+    "dialect": "Not recorded",
+    "category": "Political Life and Administration"
+  },
+  {
+    "word": "elϵ̄nu",
+    "kannada": "ಎಲೇನು",
+    "meaning": "Younger brother",
+    "kannada_meaning": "ತಮ್ಮ",
+    "dialect": "Not recorded",
+    "category": "Relation"
+  },
+  {
+    "word": "ettarϵ",
+    "kannada": "ಎತ್ತರೆ",
+    "meaning": "How much?",
+    "kannada_meaning": "ಎಷ್ಟು ?",
+    "dialect": "Not recorded",
+    "category": "Interrogative Words"
+  },
+  {
+    "word": "ārụgụ",
+    "kannada": "ಆರ್ಗ್",
+    "meaning": "To whom?",
+    "kannada_meaning": "ಯಾರಿಗೆ ?",
+    "dialect": "Not recorded",
+    "category": "Interrogative Words"
+  },
+  {
+    "word": "ipartụgụ",
+    "kannada": "ಇಪರ್ತ್ಗ್",
+    "meaning": "Recently",
+    "kannada_meaning": "ಇತ್ತೀಚೆಗೆ",
+    "dialect": "Not recorded",
+    "category": "Adverb"
+  },
+  {
+    "word": "dāraṇda",
+    "kannada": "ದಾರಂದ",
+    "meaning": "Door-frame",
+    "kannada_meaning": "ಬಾಗಿಲಿನ ಚೌಕಟ್ಟು",
+    "dialect": "Not recorded",
+    "category": "House and Its Parts"
+  },
+  {
+    "word": "combu",
+    "kannada": "ಚೊಂಬು",
+    "meaning": "Vessel with a small mouth; copper",
+    "kannada_meaning": "ಚೆಂಬು, ತಂಬಿಗೆ, ತಾಮ್ರ",
+    "dialect": "Not recorded",
+    "category": "Metals and Minerals"
+  },
+  {
+    "word": "celtụ",
+    "kannada": "ಚೆಲ್ತ್",
+    "meaning": "Statement; saying",
+    "kannada_meaning": "ಹೇಳಿಕೆ, ವಚನ",
+    "dialect": "Not recorded",
+    "category": "Law and Courts"
   }
 ]
