@@ -1,0 +1,7 @@
+﻿assets/moodboard/
+moodboard/
+*.zip
+.env
+.env.local
+.DS_Store
+Thumbs.db

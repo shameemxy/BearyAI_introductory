@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Beary AI — Give the Beary Voice a Place in the Future</title>
+  <title>Beary AI — Give the Beary Voice a Place in History</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:," />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -143,12 +144,12 @@
     <div class="lex-wrap">
       <div class="lex-head reveal">
         <h2 class="display">The Open <em>Lexicon</em></h2>
-        <p class="lex-lede">A curated preview from our 20,000-word Beary compilation. Select any entry to inspect dialect usage, suggest a correction, or pledge a voice recording.</p>
+        <p class="lex-lede">A curated preview from our 20,000-word Beary compilation. Select any entry to read its meaning, suggest a correction, or pledge a voice recording.</p>
       </div>
 
       <div class="lex-bar">
         <div class="lex-bar-top">
-          <input type="search" id="lexiconSearch" aria-label="Search the lexicon" placeholder="Search Beary word, ಕನ್ನಡ, meaning, or dialect..." autocomplete="off" />
+          <input type="search" id="lexiconSearch" aria-label="Search the lexicon" placeholder="Search Beary word, ಕನ್ನಡ, or meaning..." autocomplete="off" />
           <button class="lex-random" id="lexRandom" type="button"><span aria-hidden="true">↻</span> Random Word</button>
           <span class="count" id="lexCount" aria-live="polite"></span>
         </div>
@@ -163,7 +164,7 @@
         <div class="ledger">
           <ol class="ledger-list" id="ledgerList"></ol>
           <div class="ledger-more">
-            <p><span id="moreCount">+ 19,990</span> more compiled words awaiting community verification</p>
+            <p><span id="moreCount">+ 19,950</span> more compiled words awaiting community verification</p>
             <button class="btn btn-ink" data-open-modal data-role="Volunteer" data-title="Help Verify the Lexicon" data-desc="Join as a dialect reviewer: check spellings, meanings and example sentences from the 20,000-word compilation against how your family speaks.">Help Verify →</button>
           </div>
         </div>
@@ -180,7 +181,7 @@
 
         <li class="node left reveal" data-n="01">
           <span class="dot"></span>
-          <figure class="fig" data-img><div class="ph"><img src="assets/carved-teak-doorway.png" alt="Carved teak doorway of a coastal house" loading="lazy" decoding="async" /></div></figure>
+          <figure class="fig" data-img><div class="ph"><img src="assets/bunder-twilight-lane.webp" alt="A lantern-lit lane of laterite-stone houses at twilight" loading="lazy" decoding="async" /></div></figure>
           <div class="node-copy">
             <h3><span class="n">01 ·</span> Open 20k Lexicon</h3>
             <p>Clean the data, standardize spelling aliases, and publish a searchable dialect dictionary.</p>
@@ -248,6 +249,7 @@
     <div class="footer-base">
       <span>© 2026 Beary AI Initiative · Mangaluru, coastal Karnataka</span>
       <span>Frontend prototype · ready for JSON &amp; Supabase integration</span>
+      <span class="footer-note">Visuals are AI-illustrated coastal heritage scenes; community photographs welcome.</span>
     </div>
   </footer>
 
